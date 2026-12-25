@@ -17,4 +17,3 @@ group by category
 having avg(price) > 5000
 order by avg(price) desc;
 
-3) 
